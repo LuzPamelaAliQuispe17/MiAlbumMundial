@@ -1,0 +1,64 @@
+.fondo3 {
+  background-color: #ead0ff; 
+  min-height: 100vh;         
+}
+.panel-equipo {
+  background-color: #fffde7;
+  padding: 2rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075);
+  border-radius: 0.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid #fff9c4;
+}
+
+.titulo-equipo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 1rem;
+}
+
+.icono-bandera {
+  width: 50px;
+  height: 35px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.tarjeta-jugador {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,0.125);
+  border-radius: 0.75rem;
+  background-color: #fff;
+  transition: transform 0.2s;
+}
+
+.tarjeta-jugador:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.15) !important;
+}
+
+.contenedor-imagen {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.img-figurita {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 0.25rem;
+}
+
+.card-body {
+  padding: 1rem;
+}

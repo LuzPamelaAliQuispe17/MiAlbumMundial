@@ -1,0 +1,51 @@
+
+
+.contenedor {
+  width: 100%;
+  padding: 10px; 
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  background-color: #ffffff; 
+  z-index: 1000;
+}
+
+.boton {
+  background-color: #ffffff;
+  padding: 5px;
+  border-radius: 50px; 
+  display: flex;
+  width: 100%;   
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden; 
+}
+
+.btn {
+  flex: 1;
+  text-align: center;
+  padding: 12px 0;
+  border-radius: 50px; 
+  text-decoration: none;
+  color: #6c757d;
+  font-weight: 600;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+.btn.active {
+  background-color: hwb(231 10% 5%); 
+  color: white !important;
+}
+
+.btn:hover:not(.active) {
+  background-color: #e9ecef;
+  color: #001f3f;
+}
+
+
+@media (max-width: 576px) {
+  .boton {
+    flex-direction: column; 
+    border-radius: 20px; 
+  }
+}

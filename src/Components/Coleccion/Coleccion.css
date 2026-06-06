@@ -1,0 +1,78 @@
+.fondo {
+  background-color: #aacff5; 
+  min-height: 100vh;         
+}
+.card {
+  border-radius: 15px;
+  transition: transform 0.2s;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-width: 360px;
+}
+
+.card-body {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 100%;
+}
+
+.img-jugador {
+  width: 120px;
+  object-fit: cover;
+  border-radius: 2px;
+  background-color: #f1f1f1;
+}
+
+button.btn-figura {
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  border: 2px solid transparent;
+  padding: 8px 16px;
+  cursor: pointer;
+  display: block;
+  width: 100%;
+}
+
+.btn-plomo {
+  background-color: #e2e8f0;
+  color: #64748b;
+}
+
+.btn-plomo:hover {
+  background-color: #ff0000;
+  box-shadow: 0 0 10px rgb(4, 226, 63);
+  border-color: #3de35c;
+}
+
+.btn-verde {
+  background-color: #2ecc71;
+  color: #ffffff;
+  border-color: #2ecc71;
+  box-shadow: 0 0 10px rgba(46, 204, 113, 0.4);
+}
+
+.btn-verde:hover {
+  background-color: #27ae60;
+  box-shadow: 0 0 15px rgba(46, 204, 113, 0.7);
+  transform: scale(1.02);
+}
+
+.estrella-inactiva {
+  color: #d1d5db;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.estrella-activa {
+  color: #f59e0b;
+  cursor: pointer;
+  filter: drop-shadow(0 0 6px #f59e0b);
+  transition: color 0.3s;
+}
+.texto-boton {
+  color: #ffffff !important;
+  font-weight: bold;
+}
